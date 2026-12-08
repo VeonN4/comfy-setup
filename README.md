@@ -12,7 +12,7 @@ One-command install set of model into an existing ComfyUI install.
 # or run it and let it ask for the path
 ./setup-comfyui.sh
 
-# One liner
+# One-liner
 bash <(curl -fsSL https://raw.githubusercontent.com/VeonN4/comfy-setup/refs/heads/main/setup-comfyui.sh)
 ```
 
