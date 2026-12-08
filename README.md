@@ -13,7 +13,7 @@ One-command install set of model into an existing ComfyUI install.
 ./setup-comfyui.sh
 
 # One liner
-curl -fsSL https://raw.githubusercontent.com/VeonN4/comfy-setup/refs/heads/main/setup-comfyui.sh | bash
+bash <(curl -fsSL https://raw.githubusercontent.com/VeonN4/comfy-setup/refs/heads/main/setup-comfyui.sh)
 ```
 
 Point it at the folder that contains `main.py`:
