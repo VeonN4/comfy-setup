@@ -35,11 +35,4 @@ Point it at the folder that contains `main.py`:
 
 It also runs `pip install -r ComfyUI-GGUF/requirements.txt` using the Python that ships with your ComfyUI (`python_embeded`, `.venv` or `venv`, otherwise `python`/`python3` from `PATH`).
 
-## Behaviour
-
-- **Re-runnable.** Files that are already complete are skipped; partial `.part`-style leftovers resume where they stopped (`curl -C -`), and a failed resume restarts that one file.
-- **URL fix.** The `SETUP.md` links use `/blob/main/`, which serves an HTML page instead of the file. The scripts download from `/resolve/main/` (or the pinned commit for the Comfy-Org files) — the file names are unchanged.
-- **Checks first.** Both scripts verify the path looks like ComfyUI, check that `curl`/`git` exist, and warn when the target drive has less than 25 GB free.
-- **Leaves your files alone.** An existing `ComfyUI-GGUF` folder is only `git pull`ed if it's a git checkout, and never deleted.
-
 The `.gguf` diffusion model needs the **ComfyUI-GGUF** 
